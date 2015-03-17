@@ -2,8 +2,6 @@ Welcome to the itsimple wiki!
 
 #summary Table of Contents.
 
-<wiki:toc max_depth="2" />
-
   * [Introduction Introduction]
   * [Description Description]
   * [Tutorials Tutorials]
